@@ -1,0 +1,19 @@
+[root@ip-172-31-31-23 bin]# history
+    1  vim tomcat.sh
+    2  sh tomcat.sh 
+    3  vim /opt/apache-tomcat-9.0.117/webapps/manager/META-INF/ && vim context.xml
+    4  cd /opt/apache-tomcat-9.0.117/webapps/manager/META-INF/ && vim context.xml
+    5  vim context.xml 
+    6  cd ~/
+    7  cd /opt/
+    8  wget https://download.sonatype.com/nexus/3/nexus-3.99.2-01-linux-x86_64.tar.gz
+    9  ls -l
+   10  tar -xvzf nexus-3.99.2-01-linux-x86_64.tar.gz 
+   11  cd nexus-3.99.2-01/
+   12  ls -l
+   13  cd ..
+   14  useradd theeranaustin
+   15  chown -R theeranaustin:theeranaustin nexus-3.99.2-01 sonatype-work/
+   16  cd nexus-3.99.2-01/bin/
+   17  su theeranaustin
+   18  history
