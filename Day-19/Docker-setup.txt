@@ -1,0 +1,14 @@
+yum install git docker awscli-2 -y
+systemctl enable --now docker
+mkdir docker-project
+cd docker-project/
+echo "---
+FROM nginx:latest
+RUN apt-get update && apt-get -y install git
+RUN rm -f /usr/share/nginx/html/*
+RUN git clone https://github.com/nsatwik/browny-nginx.git webapp
+RUN cp -rf webapp/* /usr/share/nginx/html/"
+vim Dockerfile
+docker build -t webapp:v1 .
+docker images
+docker run -d --name webapp-container -p 3000:80 webapp:v1
